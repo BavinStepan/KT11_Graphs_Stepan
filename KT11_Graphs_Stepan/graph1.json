@@ -1,0 +1,15 @@
+{
+  "vertices": [
+    { "id": "A" }, { "id": "B" }, { "id": "C" }, { "id": "D" }, { "id": "E" }, { "id": "F" }
+  ],
+  "edges": [
+    { "from": "A", "to": "B", "weight": 4 },
+    { "from": "A", "to": "C", "weight": 2 },
+    { "from": "C", "to": "B", "weight": 1 },
+    { "from": "B", "to": "D", "weight": 5 },
+    { "from": "C", "to": "D", "weight": 8 },
+    { "from": "D", "to": "E", "weight": 2 },
+    { "from": "B", "to": "E", "weight": 10 },
+    { "from": "E", "to": "F", "weight": 3 }
+  ]
+}
